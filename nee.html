@@ -80,7 +80,6 @@
     <h1 class="rv d3"><span class="gold">Bedankt!</span></h1>
     <p class="msg rv d3">Jammer dat je er deze keer niet bij bent. Tot de volgende keer!</p>
     <div class="team gold rv d4">Team YourProgram</div>
-    <p class="hint rv d4"><strong>Twee data deze keer:</strong> zaterdag 7 november en zaterdag 21 november. Misschien past de andere datum wel? Laat het weten via dezelfde mail, met de link bij die datum.</p>
   </section>
 </div>
 
@@ -102,12 +101,18 @@
 
 <script>
   var dates = [
-    { label:"18 JULI",      d:"2026-07-18" },
-    { label:"15 AUGUSTUS",  d:"2026-08-15" },
-    { label:"12 SEPTEMBER", d:"2026-09-12" },
-    { label:"10 OKTOBER",   d:"2026-10-10" },
-    { label:"7 NOVEMBER",   d:"2026-11-07" },
-    { label:"21 NOVEMBER",  d:"2026-11-21" }
+    { label:"16 JANUARI",   d:"2027-01-16" },
+    { label:"13 FEBRUARI",  d:"2027-02-13" },
+    { label:"6 MAART",      d:"2027-03-06" },
+    { label:"10 APRIL",     d:"2027-04-10" },
+    { label:"29 MEI",       d:"2027-05-29" },
+    { label:"26 JUNI",      d:"2027-06-26" },
+    { label:"17 JULI",      d:"2027-07-17" },
+    { label:"14 AUGUSTUS",  d:"2027-08-14" },
+    { label:"18 SEPTEMBER", d:"2027-09-18" },
+    { label:"9 OKTOBER",    d:"2027-10-09" },
+    { label:"20 NOVEMBER",  d:"2027-11-20" },
+    { label:"11 DECEMBER",  d:"2027-12-11" }
   ];
   var today = new Date(); today.setHours(0,0,0,0);
   var upcoming = dates.filter(function(x){ return new Date(x.d) >= today; });
